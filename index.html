@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Notes App</title>
+    <link rel="stylesheet" href="notes.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>📝 Digital Notes</h1>
+
+        <div class="top-bar">
+            <input type="text" id="search" placeholder="Search notes...">
+            <button id="addBtn">+ New Note</button>
+        </div>
+
+        <div id="notesContainer" class="notes-grid"></div>
+    </div>
+
+    <!-- Hidden Note Form -->
+    <div class="modal" id="noteModal">
+        <div class="modal-content">
+            <h2 id="modalTitle">New Note</h2>
+
+            <input type="text" id="noteTitle" placeholder="Title">
+
+            <textarea id="noteContent" rows="8" placeholder="Write your note here..."></textarea>
+
+            <div class="buttons">
+                <button id="saveBtn">Save</button>
+                <button id="cancelBtn">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="notes.js"></script>
+
+</body>
+
+</html>
